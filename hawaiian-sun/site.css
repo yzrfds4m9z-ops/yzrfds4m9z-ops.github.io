@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif;
+  line-height: 1.75;
+}
+body { margin: 0; }
+main { max-width: 43rem; margin: auto; padding: 2rem 1.25rem 4rem; }
+header { border-bottom: 1px solid #888; padding-bottom: .75rem; }
+h1 { line-height: 1.25; margin: .75rem 0; font-size: clamp(1.75rem, 6vw, 2.5rem); }
+h2 { margin: 1.75rem 0 .5rem; font-size: 1.22rem; }
+p { margin: .5rem 0; }
+a { color: #a13616; text-underline-offset: .16em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid; outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+section[lang=en] { margin-top: 2.5rem; padding-top: .75rem; border-top: 1px solid #888; }
+@media (prefers-color-scheme: dark) { a { color: #ffae85; } }
